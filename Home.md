@@ -15,6 +15,8 @@ NBS-ISCC Munsell colour chart
 http://tx4.us/nbs-iscc.htm
 
 
+#Yupana
+(possible abacus for use with quipu)
 
 http://kunturweb.altervista.org/pag/en/tk-yupana.html
 
